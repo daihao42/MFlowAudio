@@ -2,7 +2,7 @@
 
 <h2>MFlowAudio: Efficient Text-to-Audio Synthesis via Mamba-based Stateful Flow Matching </h2>
 
-[Hao Dai](https://github.com/daihao42), [Panyu Chen](https://ocelottamer.github.io/), [Jagmohan Chauhan](https://sites.google.com/view/jagmohan-chauhan/home)
+[Hao Dai](https://daihao42.github.io), [Panyu Chen](https://ocelottamer.github.io/), [Jagmohan Chauhan](https://sites.google.com/view/jagmohan-chauhan/home)
 
 University College London
 
