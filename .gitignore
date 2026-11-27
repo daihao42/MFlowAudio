@@ -124,7 +124,6 @@ cython_debug/
 *.dat
 *.pkl
 *.joblib
-*.png
 *.wav
 
 **/*.pyc
@@ -136,7 +135,6 @@ cython_debug/
 **/*.dat
 **/*.pkl
 **/*.joblib
-**/*.png
 **/*.wav
 
 *.pt
