@@ -13,7 +13,7 @@ King's College London
 
 </div>
 <div align="center">
-<img src="figs/mflowaudio.pdf" alt="Visualization">
+<img src="figs/mflowaudio.png" alt="Visualization">
 </div>
 
 ## Usage
